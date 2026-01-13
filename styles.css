@@ -1,0 +1,107 @@
+/* Global Styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f3f3f3;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #10B981;
+    padding: 15px 0;
+}
+
+.nav-links {
+    list-style: none;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    display: inline;
+    margin: 0 15px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    padding: 30px;
+}
+
+.profile-img {
+    border-radius: 50%;
+    margin: 15px 0;
+}
+
+/* Sections */
+.section {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.section ul {
+    list-style-position: inside;
+    padding: 0;
+}
+
+.section ul li {
+    margin: 8px 0;
+}
+
+/* Table */
+.project-table {
+    margin: 0 auto;
+    background-color: white;
+    border-collapse: collapse;
+}
+
+.project-table th {
+    background-color: #14B8A6;
+    color: white;
+}
+
+/* Contact Form */
+.contact-form {
+    display: inline-block;
+    text-align: left;
+    margin-top: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+.contact-form input[type="submit"] {
+    background-color: #10B981;
+    border: none;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.contact-form input[type="submit"]:hover {
+    background-color: #14B8A6;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #111827;
+    color: white;
+}
