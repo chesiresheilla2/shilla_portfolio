@@ -1,4 +1,4 @@
-/* Global Styles */
+
 body {
     font-family: 'Roboto', sans-serif;
     background-color: #f3f3f3;
@@ -6,7 +6,7 @@ body {
     padding: 0;
 }
 
-/* Navbar */
+
 .navbar {
     background-color: #10B981;
     padding: 15px 0;
@@ -34,7 +34,7 @@ body {
     text-decoration: underline;
 }
 
-/* Header */
+
 .header {
     text-align: center;
     padding: 30px;
@@ -45,7 +45,7 @@ body {
     margin: 15px 0;
 }
 
-/* Sections */
+
 .section {
     text-align: center;
     padding: 30px 20px;
@@ -60,7 +60,6 @@ body {
     margin: 8px 0;
 }
 
-/* Table */
 .project-table {
     margin: 0 auto;
     background-color: white;
@@ -72,7 +71,6 @@ body {
     color: white;
 }
 
-/* Contact Form */
 .contact-form {
     display: inline-block;
     text-align: left;
@@ -98,7 +96,7 @@ body {
     background-color: #14B8A6;
 }
 
-/* Footer */
+
 .footer {
     text-align: center;
     padding: 15px;
